@@ -1,0 +1,46 @@
+.komorka {
+  width: 4.5vmin;
+  height: 4.5vmin;
+  background-color: #555;
+  border: 1px solid #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2vmin;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  user-select: none;
+}
+
+.komorka:not(.odkryta):hover {
+  background-color: #666;
+}
+
+.komorka.odkryta {
+  background-color: #444;
+  cursor: default;
+}
+
+.komorka.mina-odkryta {
+  background-color: #c0392b;
+}
+
+.komorka.jest-oflagowana::before {
+  content: '\1F6A9'; /* Unicode for flag */
+  font-size: 2.5vmin;
+}
+
+.komorka .ma-mine::before {
+  content: '\1F4A3'; /* Unicode for bomb */
+  font-size: 2.5vmin;
+}
+
+.sasiednie-miny-1 { color: #3498db; }
+.sasiednie-miny-2 { color: #2ecc71; }
+.sasiednie-miny-3 { color: #e74c3c; }
+.sasiednie-miny-4 { color: #9b59b6; }
+.sasiednie-miny-5 { color: #f1c40f; }
+.sasiednie-miny-6 { color: #1abc9c; }
+.sasiednie-miny-7 { color: #ecf0f1; }
+.sasiednie-miny-8 { color: #95a5a6; }

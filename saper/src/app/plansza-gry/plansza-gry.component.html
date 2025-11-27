@@ -1,0 +1,28 @@
+<h1>Saper</h1>
+
+<div class="sterowanie">
+  <button (click)="ustawPoziomTrudnosci('latwy')" [class.aktywny]="serwisGry.poziomTrudnosci() === 'latwy'">Łatwy</button>
+  <button (click)="ustawPoziomTrudnosci('sredni')" [class.aktywny]="serwisGry.poziomTrudnosci() === 'sredni'">Średni</button>
+  <button (click)="ustawPoziomTrudnosci('trudny')" [class.aktywny]="serwisGry.poziomTrudnosci() === 'trudny'">Trudny</button>
+</div>
+
+@if (serwisGry.statusGry() === 'wygrana') {
+  <div class="status-gry wygrana">Wygrałeś!</div>
+}
+@if (serwisGry.statusGry() === 'przegrana') {
+  <div class="status-gry przegrana">Przegrałeś!</div>
+}
+
+<div class="plansza-kontener">
+    <div class="plansza" [style.--rozmiar-planszy]="serwisGry.rozmiarPlanszy()">
+        @for (rzad of serwisGry.plansza(); track rzad) {
+            @for (komorka of rzad; track komorka) {
+                <app-komorka [komorka]="komorka" />
+            }
+        }
+    </div>
+</div>
+
+@if (serwisGry.statusGry() === 'wygrana' || serwisGry.statusGry() === 'przegrana') {
+  <button class="przycisk-restart" (click)="restartujGre()">Zagraj ponownie</button>
+}

@@ -1,0 +1,9 @@
+<div [class]="klasaCss()" (click)="handleClick($event)" (contextmenu)="handleRightClick($event)">
+  @if (komorka().jestOdkryta) {
+    @if (komorka().maMine) {
+      <span class="ma-mine"></span>
+    } @else if (komorka().sasiednieMiny > 0) {
+      <span [class]="klasaSasiadow">{{ komorka().sasiednieMiny }}</span>
+    }
+  }
+</div>

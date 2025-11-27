@@ -1,0 +1,80 @@
+h1 {
+  text-align: center;
+  color: #e0e0e0;
+  margin-bottom: 20px;
+  font-size: 3rem;
+}
+
+.sterowanie {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.sterowanie button {
+  background-color: #444;
+  color: #e0e0e0;
+  border: 1px solid #666;
+  padding: 10px 20px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.sterowanie button.aktywny {
+  background-color: #6a0dad;
+  border-color: #8a2be2;
+}
+
+.plansza-kontener {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plansza {
+  display: grid;
+  grid-template-columns: repeat(var(--rozmiar-planszy, 9), 1fr);
+  gap: 2px;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  max-width: 80vmin;
+  max-height: 80vmin;
+}
+
+.status-gry {
+  text-align: center;
+  font-size: 2rem;
+  margin: 20px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.wygrana {
+  color: #4caf50;
+  background-color: rgba(76, 175, 80, 0.2);
+}
+
+.przegrana {
+  color: #f44336;
+  background-color: rgba(244, 67, 54, 0.2);
+}
+
+.przycisk-restart {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  background-color: #6a0dad;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.przycisk-restart:hover {
+  background-color: #8a2be2;
+}
